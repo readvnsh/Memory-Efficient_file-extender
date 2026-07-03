@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.o
+*.obj
+analyzer
+analyzer.exe
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local test output
+/tmp/
+*.log

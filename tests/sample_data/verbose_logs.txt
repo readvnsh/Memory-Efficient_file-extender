@@ -1,0 +1,10 @@
+2024-01-16 11:02:00 INFO devops AuthService: user login succeeded
+2024-01-16 11:02:02 INFO devops OrderService: order created
+2024-01-16 11:02:04 INFO devops PaymentService: payment authorized
+2024-01-16 11:02:06 DEBUG devops SearchService: query latency 12ms
+2024-01-16 11:02:08 DEBUG devops UserService: profile loaded
+2024-01-16 11:02:10 WARNING devops OrderService: retrying connection
+2024-01-16 11:02:12 ERROR devops AuthService: invalid credentials
+2024-01-16 11:02:14 ERROR devops AuthService: invalid credentials
+2024-01-16 11:02:16 INFO devops SearchService: query executed
+2024-01-16 11:02:18 INFO devops PaymentService: payment authorized
